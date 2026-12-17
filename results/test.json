@@ -1,0 +1,9 @@
+{
+  "accuracy": 0.9165,
+  "f1": 0.9176,
+  "roc_auc": 0.9724,
+  "correct_negative": 2241,
+  "correct_positive": 2304,
+  "negative_called_positive": 229,
+  "positive_called_negative": 185
+}

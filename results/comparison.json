@@ -1,0 +1,32 @@
+{
+  "LSTM without masking": {
+    "accuracy": 0.5294,
+    "short_accuracy": 0.4393,
+    "examples": [
+      0.468,
+      0.468,
+      0.468,
+      0.468
+    ]
+  },
+  "LSTM with masking": {
+    "accuracy": 0.8661,
+    "short_accuracy": 0.8787,
+    "examples": [
+      0.798,
+      0.004,
+      0.734,
+      0.009
+    ]
+  },
+  "TF-IDF + Logistic Regression": {
+    "accuracy": 0.9173,
+    "short_accuracy": 0.9121,
+    "examples": [
+      0.983,
+      0.0,
+      0.992,
+      0.001
+    ]
+  }
+}
